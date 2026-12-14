@@ -1,0 +1,173 @@
+[2026-10-21 07:59:36] Atribuição registrada no Ticket GLPI #9567; nenhuma alteração enviada ao Tasy.
+[2026-10-21 07:59:38] OS criada e vinculada: Ticket GLPI #9567 -> OS Tasy #975103.
+[2026-10-21 11:24:53] Atribuição registrada no Ticket GLPI #9568; nenhuma alteração enviada ao Tasy.
+[2026-10-21 11:24:59] OS criada e vinculada: Ticket GLPI #9568 -> OS Tasy #975184.
+[2026-10-21 11:53:19] Atribuição registrada no Ticket GLPI #9568; nenhuma alteração enviada ao Tasy.
+[2026-10-21 11:53:44] Solução registrada no Ticket #9568, vinculado à OS Tasy #975184. Aguardando fechamento do chamado para sincronizar o status.
+[2026-10-21 15:07:02] Ticket #9569 ignorado: chamado originado do Tasy.
+[2026-10-21 15:07:02] Atribuição registrada no Ticket GLPI #9569; nenhuma alteração enviada ao Tasy.
+[2026-10-22 07:50:53] Atribuição registrada no Ticket GLPI #9570; nenhuma alteração enviada ao Tasy.
+[2026-10-22 07:50:55] OS criada e vinculada: Ticket GLPI #9570 -> OS Tasy #975299.
+[2026-10-22 08:03:14] DEBUG ITEM_UPDATE | Ticket #9570 | status=1 | updates=["takeintoaccount_delay_stat","takeintoaccountdate","ola_ttr_begin_date","ola_tto_begin_date","date_mod"]
+[2026-10-22 08:03:14] Atribuição registrada no Ticket GLPI #9570; nenhuma alteração enviada ao Tasy.
+[2026-10-22 08:03:14] DEBUG ITEM_UPDATE | Ticket #9570 | status=2 | updates=["status","ola_ttr_begin_date","ola_tto_begin_date","date_mod","takeintoaccountdate","takeintoaccount_delay_stat"]
+[2026-10-22 08:43:03] DEBUG ITEM_UPDATE | Ticket #9570 | status=2 | updates=["ola_ttr_begin_date","ola_tto_begin_date","date_mod"]
+[2026-10-22 08:43:03] DEBUG ITEM_UPDATE | Ticket #9570 | status=1 | updates=["status","date_mod"]
+[2026-10-22 13:50:02] Ticket #9571 ignorado: chamado originado do Tasy.
+[2026-10-22 14:47:02] Ticket #9572 ignorado: chamado originado do Tasy.
+[2026-10-22 14:47:02] Atribuição registrada no Ticket GLPI #9572; nenhuma alteração enviada ao Tasy.
+[2026-10-23 07:34:46] Atribuição registrada no Ticket GLPI #9573; nenhuma alteração enviada ao Tasy.
+[2026-10-23 07:34:48] OS criada e vinculada: Ticket GLPI #9573 -> OS Tasy #975427.
+[2026-10-23 14:03:02] Ticket #9574 ignorado: chamado originado do Tasy.
+[2026-10-26 16:26:05] Ticket #9575 ignorado: chamado originado do Tasy.
+[2026-10-27 14:08:04] Ticket #9576 ignorado: chamado originado do Tasy.
+[2026-10-27 14:08:04] Atribuição registrada no Ticket GLPI #9576; nenhuma alteração enviada ao Tasy.
+[2026-10-27 15:23:02] Ticket #9577 ignorado: chamado originado do Tasy.
+[2026-10-27 15:28:02] Ticket #9578 ignorado: chamado originado do Tasy.
+[2026-10-27 16:16:02] Ticket #9579 ignorado: chamado originado do Tasy.
+[2026-10-27 16:20:03] Ticket #9580 ignorado: chamado originado do Tasy.
+[2026-10-27 16:20:03] Atribuição registrada no Ticket GLPI #9580; nenhuma alteração enviada ao Tasy.
+[2026-10-27 16:49:02] Ticket #9581 ignorado: chamado originado do Tasy.
+[2026-10-28 09:36:04] Ticket #9582 ignorado: chamado originado do Tasy.
+[2026-10-28 09:36:04] Atribuição registrada no Ticket GLPI #9582; nenhuma alteração enviada ao Tasy.
+[2026-10-28 11:33:02] Ticket #9583 ignorado: chamado originado do Tasy.
+[2026-10-28 11:33:02] Atribuição registrada no Ticket GLPI #9583; nenhuma alteração enviada ao Tasy.
+[2026-10-28 15:24:39] DEBUG ITEM_UPDATE | Ticket #9547 | status=1 | updates=["status","ola_ttr_begin_date","internal_time_to_resolve","ola_tto_begin_date","internal_time_to_own","date_mod"]
+[2026-10-28 15:24:39] DEBUG ITEM_UPDATE | Ticket #9548 | status=1 | updates=["ola_ttr_begin_date","internal_time_to_resolve","ola_tto_begin_date","internal_time_to_own","date_mod"]
+[2026-10-28 15:24:40] DEBUG ITEM_UPDATE | Ticket #9549 | status=1 | updates=["ola_ttr_begin_date","internal_time_to_resolve","ola_tto_begin_date","internal_time_to_own","date_mod"]
+[2026-10-28 15:24:40] DEBUG ITEM_UPDATE | Ticket #9550 | status=1 | updates=["ola_ttr_begin_date","internal_time_to_resolve","ola_tto_begin_date","internal_time_to_own","date_mod"]
+[2026-10-28 15:24:40] DEBUG ITEM_UPDATE | Ticket #9553 | status=1 | updates=["ola_ttr_begin_date","internal_time_to_resolve","ola_tto_begin_date","internal_time_to_own","users_id_lastupdater","date_mod"]
+[2026-10-28 15:24:40] DEBUG ITEM_UPDATE | Ticket #9554 | status=1 | updates=["ola_ttr_begin_date","internal_time_to_resolve","ola_tto_begin_date","internal_time_to_own","users_id_lastupdater","date_mod"]
+[2026-10-28 15:24:40] DEBUG ITEM_UPDATE | Ticket #9556 | status=1 | updates=["ola_ttr_begin_date","internal_time_to_resolve","ola_tto_begin_date","internal_time_to_own","users_id_lastupdater","date_mod"]
+[2026-10-28 15:24:40] DEBUG ITEM_UPDATE | Ticket #9557 | status=1 | updates=["ola_ttr_begin_date","internal_time_to_resolve","ola_tto_begin_date","internal_time_to_own","users_id_lastupdater","date_mod"]
+[2026-10-28 15:24:40] DEBUG ITEM_UPDATE | Ticket #9558 | status=1 | updates=["ola_ttr_begin_date","internal_time_to_resolve","ola_tto_begin_date","internal_time_to_own","users_id_lastupdater","date_mod"]
+[2026-10-28 15:24:41] DEBUG ITEM_UPDATE | Ticket #9559 | status=1 | updates=["ola_ttr_begin_date","internal_time_to_resolve","ola_tto_begin_date","internal_time_to_own","users_id_lastupdater","date_mod"]
+[2026-10-28 15:24:41] DEBUG ITEM_UPDATE | Ticket #9560 | status=1 | updates=["ola_ttr_begin_date","internal_time_to_resolve","ola_tto_begin_date","internal_time_to_own","users_id_lastupdater","date_mod"]
+[2026-10-28 15:24:41] DEBUG ITEM_UPDATE | Ticket #9561 | status=1 | updates=["ola_ttr_begin_date","internal_time_to_resolve","ola_tto_begin_date","internal_time_to_own","users_id_lastupdater","date_mod"]
+[2026-10-28 15:24:41] DEBUG ITEM_UPDATE | Ticket #9562 | status=1 | updates=["ola_ttr_begin_date","internal_time_to_resolve","ola_tto_begin_date","internal_time_to_own","users_id_lastupdater","date_mod"]
+[2026-10-28 15:24:41] DEBUG ITEM_UPDATE | Ticket #9563 | status=1 | updates=["ola_ttr_begin_date","internal_time_to_resolve","ola_tto_begin_date","internal_time_to_own","users_id_lastupdater","date_mod"]
+[2026-10-28 15:24:41] DEBUG ITEM_UPDATE | Ticket #9566 | status=1 | updates=["ola_ttr_begin_date","internal_time_to_resolve","ola_tto_begin_date","internal_time_to_own","users_id_lastupdater","date_mod"]
+[2026-10-28 15:24:41] DEBUG ITEM_UPDATE | Ticket #9567 | status=1 | updates=["ola_ttr_begin_date","internal_time_to_resolve","ola_tto_begin_date","internal_time_to_own","date_mod"]
+[2026-10-28 15:24:41] DEBUG ITEM_UPDATE | Ticket #9569 | status=1 | updates=["ola_ttr_begin_date","internal_time_to_resolve","ola_tto_begin_date","internal_time_to_own","users_id_lastupdater","date_mod"]
+[2026-10-28 15:24:41] DEBUG ITEM_UPDATE | Ticket #9570 | status=1 | updates=["ola_ttr_begin_date","internal_time_to_resolve","ola_tto_begin_date","internal_time_to_own","date_mod"]
+[2026-10-28 15:24:42] DEBUG ITEM_UPDATE | Ticket #9572 | status=1 | updates=["ola_ttr_begin_date","internal_time_to_resolve","ola_tto_begin_date","internal_time_to_own","users_id_lastupdater","date_mod"]
+[2026-10-28 15:24:42] DEBUG ITEM_UPDATE | Ticket #9573 | status=1 | updates=["ola_ttr_begin_date","internal_time_to_resolve","ola_tto_begin_date","internal_time_to_own","date_mod"]
+[2026-10-28 15:24:42] DEBUG ITEM_UPDATE | Ticket #9576 | status=1 | updates=["ola_ttr_begin_date","internal_time_to_resolve","ola_tto_begin_date","internal_time_to_own","users_id_lastupdater","date_mod"]
+[2026-10-28 15:24:42] DEBUG ITEM_UPDATE | Ticket #9580 | status=1 | updates=["ola_ttr_begin_date","internal_time_to_resolve","ola_tto_begin_date","internal_time_to_own","users_id_lastupdater","date_mod"]
+[2026-10-28 15:24:42] DEBUG ITEM_UPDATE | Ticket #9582 | status=1 | updates=["ola_ttr_begin_date","ola_tto_begin_date","users_id_lastupdater","date_mod"]
+[2026-10-28 15:24:42] DEBUG ITEM_UPDATE | Ticket #9583 | status=1 | updates=["ola_ttr_begin_date","ola_tto_begin_date","users_id_lastupdater","date_mod"]
+[2026-10-28 15:57:03] Ticket #9584 ignorado: chamado originado do Tasy.
+[2026-10-29 06:46:04] Ticket #9585 ignorado: chamado originado do Tasy.
+[2026-10-29 06:46:04] Atribuição registrada no Ticket GLPI #9585; nenhuma alteração enviada ao Tasy.
+[2026-10-29 08:11:02] Ticket #9586 ignorado: chamado originado do Tasy.
+[2026-10-29 08:11:02] Atribuição registrada no Ticket GLPI #9586; nenhuma alteração enviada ao Tasy.
+[2026-10-29 08:16:02] Ticket #9587 ignorado: chamado originado do Tasy.
+[2026-10-29 15:47:03] Ticket #9588 ignorado: chamado originado do Tasy.
+[2026-11-03 07:58:04] Ticket #9589 ignorado: chamado originado do Tasy.
+[2026-11-03 07:58:04] Atribuição registrada no Ticket GLPI #9589; nenhuma alteração enviada ao Tasy.
+[2026-11-03 08:41:02] Ticket #9590 ignorado: chamado originado do Tasy.
+[2026-11-03 08:41:02] Atribuição registrada no Ticket GLPI #9590; nenhuma alteração enviada ao Tasy.
+[2026-11-03 09:44:03] Ticket #9591 ignorado: chamado originado do Tasy.
+[2026-11-03 10:59:02] Ticket #9592 ignorado: chamado originado do Tasy.
+[2026-11-03 10:59:02] Atribuição registrada no Ticket GLPI #9592; nenhuma alteração enviada ao Tasy.
+[2026-11-03 11:19:02] Ticket #9593 ignorado: chamado originado do Tasy.
+[2026-11-03 14:39:02] Ticket #9594 ignorado: chamado originado do Tasy.
+[2026-11-03 14:50:02] Ticket #9595 ignorado: chamado originado do Tasy.
+[2026-11-03 14:50:02] Atribuição registrada no Ticket GLPI #9595; nenhuma alteração enviada ao Tasy.
+[2026-11-04 09:07:05] Ticket #9596 ignorado: chamado originado do Tasy.
+[2026-11-04 09:07:05] Atribuição registrada no Ticket GLPI #9596; nenhuma alteração enviada ao Tasy.
+[2026-11-04 10:06:03] Ticket #9597 ignorado: chamado originado do Tasy.
+[2026-11-04 10:55:02] Ticket #9598 ignorado: chamado originado do Tasy.
+[2026-11-04 10:55:02] Atribuição registrada no Ticket GLPI #9598; nenhuma alteração enviada ao Tasy.
+[2026-11-04 11:12:03] Ticket #9599 ignorado: chamado originado do Tasy.
+[2026-11-04 11:12:03] Atribuição registrada no Ticket GLPI #9599; nenhuma alteração enviada ao Tasy.
+[2026-11-04 14:30:02] Ticket #9600 ignorado: chamado originado do Tasy.
+[2026-11-05 14:40:03] Ticket #9601 ignorado: chamado originado do Tasy.
+[2026-11-05 14:57:02] Ticket #9602 ignorado: chamado originado do Tasy.
+[2026-11-05 14:57:02] Atribuição registrada no Ticket GLPI #9602; nenhuma alteração enviada ao Tasy.
+[2026-11-05 16:36:08] Ticket #9603 ignorado: chamado originado do Tasy.
+[2026-11-05 16:36:08] Atribuição registrada no Ticket GLPI #9603; nenhuma alteração enviada ao Tasy.
+[2026-11-06 06:59:04] Ticket #9604 ignorado: chamado originado do Tasy.
+[2026-11-06 09:59:03] Ticket #9605 ignorado: chamado originado do Tasy.
+[2026-11-06 09:59:03] Atribuição registrada no Ticket GLPI #9605; nenhuma alteração enviada ao Tasy.
+[2026-11-06 11:00:02] Ticket #9606 ignorado: chamado originado do Tasy.
+[2026-11-06 18:06:02] Ticket #9607 ignorado: chamado originado do Tasy.
+[2026-11-06 18:06:02] Atribuição registrada no Ticket GLPI #9607; nenhuma alteração enviada ao Tasy.
+[2026-11-09 09:05:04] Ticket #9608 ignorado: chamado originado do Tasy.
+[2026-11-10 10:27:05] Ticket #9609 ignorado: chamado originado do Tasy.
+[2026-11-11 09:19:04] Ticket #9610 ignorado: chamado originado do Tasy.
+[2026-11-11 09:19:04] Atribuição registrada no Ticket GLPI #9610; nenhuma alteração enviada ao Tasy.
+[2026-11-11 11:25:02] Ticket #9611 ignorado: chamado originado do Tasy.
+[2026-11-11 11:25:02] Atribuição registrada no Ticket GLPI #9611; nenhuma alteração enviada ao Tasy.
+[2026-11-11 11:55:02] Ticket #9612 ignorado: chamado originado do Tasy.
+[2026-11-11 11:55:02] Atribuição registrada no Ticket GLPI #9612; nenhuma alteração enviada ao Tasy.
+[2026-11-11 16:12:02] Ticket #9613 ignorado: chamado originado do Tasy.
+[2026-11-11 16:28:02] Ticket #9614 ignorado: chamado originado do Tasy.
+[2026-11-11 16:28:02] Atribuição registrada no Ticket GLPI #9614; nenhuma alteração enviada ao Tasy.
+[2026-11-12 06:55:04] Ticket #9615 ignorado: chamado originado do Tasy.
+[2026-11-12 07:23:02] Ticket #9616 ignorado: chamado originado do Tasy.
+[2026-11-12 07:23:02] Atribuição registrada no Ticket GLPI #9616; nenhuma alteração enviada ao Tasy.
+[2026-11-12 10:37:02] Ticket #9617 ignorado: chamado originado do Tasy.
+[2026-11-12 10:37:02] Atribuição registrada no Ticket GLPI #9617; nenhuma alteração enviada ao Tasy.
+[2026-11-12 10:44:02] Ticket #9618 ignorado: chamado originado do Tasy.
+[2026-11-12 10:44:02] Atribuição registrada no Ticket GLPI #9618; nenhuma alteração enviada ao Tasy.
+[2026-11-13 08:36:05] Ticket #9619 ignorado: chamado originado do Tasy.
+[2026-11-16 07:07:05] Ticket #9620 ignorado: chamado originado do Tasy.
+[2026-11-16 07:07:05] Atribuição registrada no Ticket GLPI #9620; nenhuma alteração enviada ao Tasy.
+[2026-11-16 11:46:02] Ticket #9621 ignorado: chamado originado do Tasy.
+[2026-11-16 11:46:02] Atribuição registrada no Ticket GLPI #9621; nenhuma alteração enviada ao Tasy.
+[2026-11-16 12:28:03] Ticket #9622 ignorado: chamado originado do Tasy.
+[2026-11-16 12:28:03] Atribuição registrada no Ticket GLPI #9622; nenhuma alteração enviada ao Tasy.
+[2026-11-17 07:30:05] Ticket #9623 ignorado: chamado originado do Tasy.
+[2026-11-17 09:32:02] Ticket #9624 ignorado: chamado originado do Tasy.
+[2026-11-18 13:31:05] Ticket #9625 ignorado: chamado originado do Tasy.
+[2026-11-18 13:31:05] Atribuição registrada no Ticket GLPI #9625; nenhuma alteração enviada ao Tasy.
+[2026-11-18 14:47:03] Ticket #9626 ignorado: chamado originado do Tasy.
+[2026-11-19 09:51:05] Ticket #9627 ignorado: chamado originado do Tasy.
+[2026-11-19 09:51:05] Atribuição registrada no Ticket GLPI #9627; nenhuma alteração enviada ao Tasy.
+[2026-11-19 10:13:03] Ticket #9628 ignorado: chamado originado do Tasy.
+[2026-11-19 10:13:03] Atribuição registrada no Ticket GLPI #9628; nenhuma alteração enviada ao Tasy.
+[2026-11-23 07:33:05] Ticket #9629 ignorado: chamado originado do Tasy.
+[2026-11-23 07:33:05] Atribuição registrada no Ticket GLPI #9629; nenhuma alteração enviada ao Tasy.
+[2026-11-23 14:28:03] Ticket #9630 ignorado: chamado originado do Tasy.
+[2026-11-23 15:01:03] Ticket #9631 ignorado: chamado originado do Tasy.
+[2026-11-23 15:01:03] Atribuição registrada no Ticket GLPI #9631; nenhuma alteração enviada ao Tasy.
+[2026-11-24 13:32:03] Ticket #9632 ignorado: chamado originado do Tasy.
+[2026-11-24 14:27:02] Ticket #9633 ignorado: chamado originado do Tasy.
+[2026-11-24 14:27:02] Atribuição registrada no Ticket GLPI #9633; nenhuma alteração enviada ao Tasy.
+[2026-11-25 09:17:05] Ticket #9634 ignorado: chamado originado do Tasy.
+[2026-11-25 09:17:05] Atribuição registrada no Ticket GLPI #9634; nenhuma alteração enviada ao Tasy.
+[2026-11-25 13:42:03] Ticket #9635 ignorado: chamado originado do Tasy.
+[2026-11-26 07:38:05] Ticket #9636 ignorado: chamado originado do Tasy.
+[2026-11-26 07:38:05] Atribuição registrada no Ticket GLPI #9636; nenhuma alteração enviada ao Tasy.
+[2026-11-26 11:45:02] Ticket #9637 ignorado: chamado originado do Tasy.
+[2026-11-26 11:45:02] Atribuição registrada no Ticket GLPI #9637; nenhuma alteração enviada ao Tasy.
+[2026-11-26 14:08:02] Ticket #9638 ignorado: chamado originado do Tasy.
+[2026-11-26 14:08:02] Atribuição registrada no Ticket GLPI #9638; nenhuma alteração enviada ao Tasy.
+[2026-11-26 15:27:02] Ticket #9639 ignorado: chamado originado do Tasy.
+[2026-11-27 08:52:04] Ticket #9640 ignorado: chamado originado do Tasy.
+[2026-11-27 09:38:03] Ticket #9641 ignorado: chamado originado do Tasy.
+[2026-11-27 09:38:03] Atribuição registrada no Ticket GLPI #9641; nenhuma alteração enviada ao Tasy.
+[2026-11-27 09:43:02] Ticket #9642 ignorado: chamado originado do Tasy.
+[2026-11-27 09:43:02] Atribuição registrada no Ticket GLPI #9642; nenhuma alteração enviada ao Tasy.
+[2026-11-27 10:59:02] Ticket #9643 ignorado: chamado originado do Tasy.
+[2026-11-27 10:59:02] Atribuição registrada no Ticket GLPI #9643; nenhuma alteração enviada ao Tasy.
+[2026-11-27 13:26:02] Ticket #9644 ignorado: chamado originado do Tasy.
+[2026-11-27 13:26:02] Atribuição registrada no Ticket GLPI #9644; nenhuma alteração enviada ao Tasy.
+[2026-11-30 09:23:05] Ticket #9645 ignorado: chamado originado do Tasy.
+[2026-11-30 09:23:05] Atribuição registrada no Ticket GLPI #9645; nenhuma alteração enviada ao Tasy.
+[2026-11-30 16:46:03] Ticket #9646 ignorado: chamado originado do Tasy.
+[2026-11-30 16:46:03] Atribuição registrada no Ticket GLPI #9646; nenhuma alteração enviada ao Tasy.
+[2026-11-30 17:43:02] Ticket #9647 ignorado: chamado originado do Tasy.
+[2026-11-30 17:43:02] Atribuição registrada no Ticket GLPI #9647; nenhuma alteração enviada ao Tasy.
+[2026-12-01 11:07:04] Ticket #9648 ignorado: chamado originado do Tasy.
+[2026-12-01 11:07:04] Atribuição registrada no Ticket GLPI #9648; nenhuma alteração enviada ao Tasy.
+[2026-12-01 11:33:02] Ticket #9649 ignorado: chamado originado do Tasy.
+[2026-12-01 11:33:02] Atribuição registrada no Ticket GLPI #9649; nenhuma alteração enviada ao Tasy.
+[2026-12-01 14:56:03] Ticket #9650 ignorado: chamado originado do Tasy.
+[2026-12-01 14:56:03] Atribuição registrada no Ticket GLPI #9650; nenhuma alteração enviada ao Tasy.
+[2026-12-01 17:20:02] Ticket #9651 ignorado: chamado originado do Tasy.
+[2026-12-01 17:22:02] Ticket #9652 ignorado: chamado originado do Tasy.
+[2026-12-01 17:25:02] Ticket #9653 ignorado: chamado originado do Tasy.
+[2026-12-02 14:12:04] Ticket #9654 ignorado: chamado originado do Tasy.
+[2026-12-02 14:12:04] Atribuição registrada no Ticket GLPI #9654; nenhuma alteração enviada ao Tasy.
